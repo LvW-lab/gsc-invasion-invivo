@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gsc-invasion-invivo"
+version = "1.0.0"
+description = "Image analysis pipeline for in vivo GSC invasion: BLI, GSC diffuseness, whole-slice cellularity, FN1 and pHH3"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "contourpy",
+    "h5py",
+    "lifelines",
+    "statsmodels",
+]
+
+[tool.setuptools]
+packages = ["gsc_invasion"]

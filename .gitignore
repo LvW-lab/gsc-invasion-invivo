@@ -1,0 +1,27 @@
+# no data, no results in this repository
+output/
+*.ims
+*.npz
+*.csv
+*.tsv
+*.xlsx
+*.png
+*.pdf
+*.svg
+*.tif
+*.tiff
+
+# local settings (real sample metadata, paths)
+settings_local.py
+*_local.py
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
