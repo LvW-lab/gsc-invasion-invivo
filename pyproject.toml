@@ -6,6 +6,8 @@ build-backend = "setuptools.build_meta"
 name = "gsc-invasion-invivo"
 version = "1.0.0"
 description = "Image analysis pipeline for in vivo GSC invasion: BLI, GSC diffuseness, whole-slice cellularity, FN1 and pHH3"
+readme = "README.md"
+license = { file = "LICENSE" }
 requires-python = ">=3.9"
 dependencies = [
     "numpy",

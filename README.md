@@ -104,3 +104,7 @@ scripts/           one script per analysis, numbered in running order
 ```
 
 Requires Python 3.9 or newer; see `requirements.txt` for the versions used.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
